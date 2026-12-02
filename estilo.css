@@ -11,6 +11,14 @@ header {
     background-color: #ff0000; /* Fondo negro */
     color: white;
 }
+.boton inicio{
+    display: inline-block;
+    padding: 15px 20px;
+    margin-right: 10px;
+    border-radius: 7px;
+    font-weight: bold;
+    background-color: #ff0000;
+}
 
 .logo {
     width: 45px;
