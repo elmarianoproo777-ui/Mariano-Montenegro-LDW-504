@@ -1,5 +1,7 @@
 body {
-    background-color: #000000;
+        font-family: Arial, sans-serif;
+    background-color: #080808;
+    color: white;
 }
 
 header {
@@ -7,9 +9,7 @@ header {
     align-items: center;
     gap: 15px;
     padding: 15px 7%;
-    border-bottom: 1px solid #000000;
-    background-color: #ff0000; /* Fondo negro */
-    color: white;
+    border-bottom: 1px solid #333;
 }
 .boton inicio{
     display: inline-block;
@@ -32,17 +32,18 @@ header {
 }
 
 main {
-    background-color: #ffffff; /* Fondo gris */
-    color: rgb(0, 0, 0);
-    margin: 0;
-    padding: 0;
-}
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 10%;
+    min-height: 600px;
+    background-color: #0d0d0d;}
 
 footer {
     display: flex;
     justify-content: space-between;
     padding: 30px 7%;
     border-top: 1px solid #333;
-    background-color: #ff0000;
-    color: white;
+    background-color: #050505;
 }
